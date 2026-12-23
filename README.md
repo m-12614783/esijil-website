@@ -41,3 +41,19 @@ eSijil-Website/
 └── assets/
     └── logo.svg
 ```
+
+## Inspiration reviewed (23 December 2026)
+These sites were reviewed for interaction ideas; their code, branding, and proprietary assets are not copied.
+- [Kinetics by Colorion](https://kinetics.colorion.co/) — 162 motion patterns, CSS examples and selected React examples.
+- [Forma UI](https://forma-ui-mocha.vercel.app/) — interactive component ideas such as stacked notifications, hold-to-confirm, animated charts and optional sound controls. The project page was surfaced through its creator's public announcement (133 free components at review time).
+- [Earshot](https://github.com/Leonxlnx/earshot) — sound-design tooling, not a drop-in website component library; no generated sound assets are bundled here.
+- [Concat](https://github.com/jub0t/concat) — keyframe, effect and transition concepts from a video editor; its application code is not included in this static website.
+- [Design Spells](https://designspells.com/) — interaction, motion, confetti, transition and easter-egg inspiration (358 indexed examples surfaced at review time).
+
+## Validation performed
+- JavaScript syntax check with Node.js (`node --check`).
+- DOM smoke harness executed initialization and the language, theme, progress, toast, card, reduced-motion, mobile-menu and search handlers.
+- HTML structure check for duplicate IDs, local image references and in-page anchor targets.
+- ZIP contents and logo path verified.
+
+A full visual test against the live GitHub Pages deployment has not been performed from this environment. Recheck the live page after committing the files.
