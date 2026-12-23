@@ -1,36 +1,37 @@
-# eSijil — Laman Web Rasmi
+# eSijil — Laman Web Rasmi (Ultimate Edition)
 
-Laman web eSijil dengan reka bentuk moden, responsif dan dwibahasa (Bahasa Melayu / English).
+Website statik dwibahasa BM/English untuk GitHub Pages. Tiada framework atau build step diperlukan.
 
-## Tetapan GitHub
+## Cara kemas kini GitHub Pages
+1. Extract ZIP ini.
+2. Buka folder `eSijil-Website`.
+3. Upload kandungan folder tersebut ke root repositori `esijil-website` (pastikan `index.html` berada di root).
+4. Pastikan folder `assets` dan `assets/logo.svg` turut dimuat naik.
+5. Commit changes dan tunggu GitHub Pages selesai deploy.
+6. Buka `https://m-12614783.github.io/esijil-website/` dan tekan Ctrl+F5.
 
-- Pemilik: `m-12614783`
-- Nama repositori dicadangkan: `esijil-website`
-- Jenis repositori: **Public**
-- URL GitHub Pages selepas diterbitkan: `https://m-12614783.github.io/esijil-website/`
+## Ciri dalam Ultimate Edition
+- BM/English language switch.
+- Light/dark theme (pilihan disimpan pada browser).
+- Scroll progress dan back-to-top.
+- Scroll reveal dan stagger animation.
+- Magnetic buttons, ripple, 3D tilt demo.
+- Interactive progress demo dan toast notification.
+- Search ciri, FAQ dan pautan bantuan.
+- Share website (Web Share API atau salin pautan).
+- Changelog / timeline.
+- Reduced-motion control dan sokongan `prefers-reduced-motion`.
+- Responsive layout untuk telefon dan desktop.
 
-## Cara terbitkan menggunakan laman GitHub
-
-1. Buka https://github.com/new dan log masuk.
-2. Repository name: `esijil-website`.
-3. Pilih **Public**, kemudian tekan **Create repository**.
-4. Tekan **Add file → Upload files**.
-5. Muat naik semua kandungan folder ini (fail `index.html`, `styles.css`, `script.js`, folder `assets` dan `README.md`). Pastikan `index.html` berada di root repositori.
-6. Tekan **Commit changes**.
-7. Buka **Settings → Pages**.
-8. Di bahagian **Build and deployment**, pilih **Deploy from a branch**.
-9. Branch: `main`; folder: `/ (root)`, kemudian tekan **Save**.
-10. Tunggu GitHub Pages menerbitkan laman web. Semak URL yang dipaparkan di halaman Settings → Pages.
-
-## Penting
-
-- Bahagian muat turun kini menghala ke GitHub Releases. Muat naik APK rasmi ke Releases apabila APK sedia diterbitkan.
-- Reka bentuk paparan aplikasi di halaman utama ialah ilustrasi, bukan tangkapan skrin aplikasi sebenar.
-- Senarai ciri menerangkan hala tuju produk. Pastikan penerangan dikemas kini mengikut ciri yang benar-benar tersedia dalam APK.
-- Borang laporan pepijat, analitik muat turun, QR dan dokumentasi terperinci belum disambungkan dalam versi laman ini.
+## Perkara penting
+- Demo pada bahagian Interactive Experience ialah contoh interaksi website, bukan data sebenar aplikasi.
+- Ciri produk yang belum tersedia dalam APK hendaklah dianggap sebagai perancangan.
+- Butang muat turun masih menuju GitHub Releases. APK sebenar perlu dimuat naik ke Releases.
+- Carian hanya mencari kandungan yang terdapat pada halaman ini.
+- Kongsi website menggunakan fungsi share browser atau clipboard; tiada backend.
+- Tiada analitik, akaun pengguna, borang backend, atau pangkalan data dalam versi statik ini.
 
 ## Struktur
-
 ```text
 eSijil-Website/
 ├── index.html
